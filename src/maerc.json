@@ -1,0 +1,186 @@
+[
+  {
+    "category": "主食料理",
+    "content": "菠菜、青江菜、越光米",
+    "description": "【奇蹟的綠色流星】利用大量綠色蔬菜與強火快炒，讓米飯染上翡翠般的色澤。據說吃下去的瞬間，眼前會出現如同彗星劃過天際般的視覺衝擊。",
+    "id": "-OiWbV7SwWzV6E9-7nKB",
+    "imageUrl": "",
+    "imagesUrl": ["", "", "", "", ""],
+    "is_enabled": 1,
+    "origin_price": 580,
+    "price": 480,
+    "title": "彗星炒飯",
+    "unit": "克"
+  },
+  {
+    "category": "創意麵食",
+    "content": "鯰魚肉泥、鯛魚高湯",
+    "description": "看起來是麵，咬下去卻是魚！將鯰魚肉做成麵條，每一口都充滿大海的鮮味與蛋白質，吃完保證精神百倍，喚醒沈睡的味蕾。",
+    "id": "-Master_Comb_02_NotNoodle",
+    "imageUrl": "https://images.unsplash.com/photo-1600490036275-35f5f1656861?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imagesUrl": [
+      "https://images.unsplash.com/photo-1633352615955-f0c99e8b7e5a?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1603661688298-870c8958ebf8?q=80&w=704&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1635685296916-95acaf58471f?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1724193102397-8c81485b7117?q=80&w=694&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1661870291992-5c65f268a091?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "is_enabled": 1,
+    "origin_price": 580,
+    "price": 480,
+    "title": "麵非麵",
+    "unit": "碗"
+  },
+  {
+    "category": "甜品湯羹",
+    "content": "紅棗、綠豆、南瓜、松子、龍眼",
+    "description": "【解毒聖品】將五種顏色的食材分別處理，熬煮出一碗色彩斑斕的養生粥。不管你是吃壞肚子還是中了黑暗料理界的毒，這碗粥都能淨化你的身心。",
+    "id": "-Master_Comb_03_Rainbow",
+    "imageUrl": "https://images.unsplash.com/photo-1766761562530-c8dd12c96d9a?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imagesUrl": [
+      "https://images.unsplash.com/photo-1652419536137-8a79e30e4600?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1666174327189-d5504cd525a0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1726729279950-224b83ae7a75?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1663054779963-cc3a05f43415?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1629805484775-910204742fb6?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "is_enabled": 1,
+    "origin_price": 280,
+    "price": 200,
+    "title": "彩虹粥",
+    "unit": "碗"
+  },
+  {
+    "category": "廣東點心",
+    "content": "整頭豬、特製燙麵",
+    "description": "燒賣的極致！打破常識的巨大尺寸，經過精密計算的黃金比例，切開後肉汁如銀河般流淌，一顆就足夠全家人圍爐飽餐一頓。",
+    "id": "-Master_Comb_04_Universe",
+    "imageUrl": "https://plus.unsplash.com/premium_photo-1661600410445-670cdcb0b50f?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imagesUrl": [
+      "https://plus.unsplash.com/premium_photo-1674601033631-79eeffaac6f9?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1545809278-56c8739d74e1?q=80&w=1130&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1700746098722-ddb3f7042b98?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1669839137069-4166d6ea11f4?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1648726443433-d5a62ba13863?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "is_enabled": 1,
+    "origin_price": 2500,
+    "price": 1999,
+    "title": "宇宙大燒賣",
+    "unit": "份"
+  },
+  {
+    "category": "廣東點心",
+    "content": "整隻明蝦、腸粉皮、燕皮",
+    "description": "【餃子大賽冠軍】利用上下麵皮不同的膨脹係數，在蒸熟掀開蒸籠的瞬間，餃子會如巨龍般昂首站立！視覺與味覺的雙重震撼。",
+    "id": "-Master_Comb_05_Dragon",
+    "imageUrl": "https://images.unsplash.com/photo-1608651273724-cfee1bd12cf6?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imagesUrl": [
+      "https://images.unsplash.com/photo-1734715164886-93d1f8486f03?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1674601032998-d9982816d2d6?q=80&w=1025&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1713616818666-738c7a597881?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1613038009893-99c04af5d379?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1645134050707-4a9181d4b45a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "is_enabled": 1,
+    "origin_price": 1200,
+    "price": 990,
+    "title": "昇龍餃子",
+    "unit": "籠"
+  },
+  {
+    "category": "四川料理",
+    "content": "豆腐、麵粉、豆渣、芋頭",
+    "description": "【紹安的復仇之作】真正的豆腐料理豆腐！超純度嫩豆腐燴料、酥鬆的豆渣芋頭肉、香Q的特製豆腐麵。三種口感在口中膨脹成三次元的立體聲，彷彿雪花融化般，讓人置身於四川大地的淡雅與快感中。",
+    "id": "-Master_Comb_06_TofuTrio",
+    "imageUrl": "https://images.unsplash.com/photo-1623509636544-4cfcb1195b40?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imagesUrl": [
+      "https://plus.unsplash.com/premium_photo-1694860349248-5e12996d903e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1765295218722-70d87c885f3a?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1695151833063-a81c6772de96?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1695044277238-6eac8969fb77?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1695044277711-8c6c5acae562?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "is_enabled": 1,
+    "origin_price": 450,
+    "price": 350,
+    "title": "豆腐三重奏",
+    "unit": "份"
+  },
+  {
+    "category": "冷盤前菜",
+    "content": "綠豆芽",
+    "description": "【御膳料理】看似平凡的豆芽菜，經過精細的去頭去尾處理，晶瑩剔透如鳳凰展翅。咬下的瞬間，清脆的聲響與爽口的滋味，是解膩的最佳選擇。",
+    "id": "-Master_Comb_07_Phoenix",
+    "imageUrl": "https://images.unsplash.com/photo-1601627641019-925d87b28381?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imagesUrl": [
+      "https://images.unsplash.com/photo-1584913394604-47399f277ad4?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1726001349283-5c887f1c32a8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1766050587700-01b29f872321?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1615485500710-aa71300612aa?q=80&w=881&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1698063454725-3679f44f99f9?q=80&w=1068&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "is_enabled": 1,
+    "origin_price": 500,
+    "price": 399,
+    "title": "鳳凰水晶",
+    "unit": "份"
+  },
+  {
+    "category": "油炸點心",
+    "content": "牛排肉",
+    "description": "解師傅的招牌點心！油炸瞬間麵皮裂開，發出如笑聲般的聲響。酥脆的外皮包裹著多汁的牛排肉塊，吃下去保證讓你笑口常開，煩惱全消。",
+    "id": "-Master_Comb_08_Smile",
+    "imageUrl": "https://images.unsplash.com/photo-1609889132708-e31330e6c7a4?q=80&w=1167&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imagesUrl": [
+      "https://images.unsplash.com/photo-1585516571266-dc009f755edf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1743324653833-98321dc52f58?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1637804906070-b6b4c3d9d08d?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1589807445273-2789a01d0b4b?q=80&w=1025&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1719292607023-b2fb3a30a9bf?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "is_enabled": 1,
+    "origin_price": 350,
+    "price": 280,
+    "title": "黃金開口笑",
+    "unit": "盒"
+  },
+  {
+    "category": "滋補湯品",
+    "content": "甲魚、哈密瓜",
+    "description": "【限量供應】將甲魚熬煮成膠質豐富的果凍，放入清甜的哈密瓜湯中。甲魚凍在口中彈跳的口感，絕對是前所未有的味覺體驗，美容養顏首選。",
+    "id": "-Master_Comb_09_Turtle",
+    "imageUrl": "https://images.unsplash.com/photo-1625535608282-8f181a38f9e7?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imagesUrl": [
+      "https://plus.unsplash.com/premium_photo-1732578506541-ce482bb5a630?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1746718547557-1a0e05bed94b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1675754199656-3573bfdd1695?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1625937712842-061738bb1e2a?q=80&w=1043&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1638865553538-2434be4c62bd?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "is_enabled": 1,
+    "origin_price": 2000,
+    "price": 1680,
+    "title": "彈跳甲魚湯",
+    "unit": "盅"
+  },
+  {
+    "category": "海鮮料理",
+    "content": "真鯛",
+    "description": "這不是一條普通的魚，這是整個中國大陸！利用真鯛獨特的體型，分別以四種不同派系的醬汁調理，讓您在一道料理中嚐盡東南西北的風土民情。",
+    "id": "-Master_Comb_10_ChinaMap",
+    "imageUrl": "https://images.unsplash.com/photo-1567460074026-7a610d9f082f?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imagesUrl": [
+      "https://images.unsplash.com/photo-1700481935677-26f2336f6f36?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1578020226954-96c7a7fcf94c?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1674498271055-3f7e00d92854?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1694370596449-eff77fd905b3?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1757090130723-ff5928e02975?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "is_enabled": 1,
+    "origin_price": 3800,
+    "price": 3200,
+    "title": "清真鯛大陸圖",
+    "unit": "組"
+  }
+]
